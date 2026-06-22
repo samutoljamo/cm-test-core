@@ -1,0 +1,1 @@
+{"timestamp":"2026-06-22T07:57:33.627Z","operation":"resource_update","target":"core/workflows/flow","parameters":{"type":"workflows","operation":{"name":"remove","target":{"name":"Deprecated","category":"closed"},"replacementValue":{"name":"Approved","category":"closed"}},"key":"states"}}
