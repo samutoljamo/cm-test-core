@@ -1,0 +1,2 @@
+{"timestamp":"2026-06-22T08:23:50.410Z","operation":"resource_update","target":"core/cardTypes/Item","parameters":{"type":"cardTypes","operation":{"name":"remove","target":{"name":"core/fieldTypes/priority","isCalculated":false}},"key":"customFields"}}
+{"timestamp":"2026-06-22T08:23:52.776Z","operation":"resource_delete","target":"core/fieldTypes/priority","parameters":{"type":"fieldTypes"}}
