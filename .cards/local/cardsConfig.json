@@ -1,0 +1,12 @@
+{
+    "schemaVersion": 5,
+    "cardKeyPrefix": "core",
+    "name": "Core",
+    "description": "",
+    "modules": [],
+    "hubs": [
+        {
+            "location": "https://raw.githubusercontent.com/CyberismoCom/cyberismo/main/tools/assets/src/hub/"
+        }
+    ]
+}
