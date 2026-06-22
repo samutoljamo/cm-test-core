@@ -1,0 +1,1 @@
+{"timestamp":"2026-06-22T07:57:37.852Z","operation":"resource_rename","target":"core/cardTypes/Task","parameters":{"type":"cardTypes","operation":{"name":"change","target":"core/cardTypes/Task","to":"core/cardTypes/Item"}}}

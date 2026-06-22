@@ -1,5 +1,5 @@
 {
-    "name": "core/cardTypes/Task",
+    "name": "core/cardTypes/Item",
     "displayName": "",
     "workflow": "core/workflows/flow",
     "customFields": [
