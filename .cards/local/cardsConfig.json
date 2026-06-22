@@ -3,6 +3,7 @@
     "cardKeyPrefix": "core",
     "name": "Core",
     "description": "",
+    "version": "1.0.0",
     "modules": [],
     "hubs": [
         {
